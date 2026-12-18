@@ -1,4 +1,4 @@
-# ALU 4-bit: Aritmetika Terpisah vs Shared Adder-Subtractor
+# ALU 4-bit
 
 Project Akhir Organisasi dan Arsitektur Komputer, Informatika, Universitas Bengkulu.
 
