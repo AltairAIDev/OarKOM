@@ -1,0 +1,4 @@
+desain,AND,OR,XOR,NOT,total gerbang,selisih thd baseline,ekuivalen NAND2,kedalaman Y,kedalaman F,kedalaman maks,kedalaman maks (level NAND2)
+Baseline,56,31,18,14,119,+0.0%,291,10,10,10,21
+Usulan V1,44,24,17,7,92,-22.7%,235,14,15,15,32
+Usulan V2,38,24,13,7,82,-31.1%,207,11,12,12,27

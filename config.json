@@ -1,0 +1,14 @@
+{
+  "circ_file": "logisim/alu4.circ",
+  "designs": {
+    "Baseline": "ALU_BASELINE",
+    "Usulan V1": "ALU_USULAN_V1",
+    "Usulan V2": "ALU_USULAN_V2"
+  },
+  "opcodes": {"ADD": 0, "SUB": 1, "AND": 2, "OR": 3, "XOR": 4, "NOTA": 5},
+  "nand2_equivalent": {"NOT": 1, "AND": 2, "OR": 3, "XOR": 4},
+  "nand2_depth": {"NOT": 1, "AND": 2, "OR": 2, "XOR": 3},
+  "initial_state": {"A": 0, "B": 0, "OP": 0},
+  "workload": {"vectors": 256, "seed": 2025, "dominant_ratio": 0.8, "boundary_ratio": 0.75,
+               "boundary_values": [0, 15]}
+}

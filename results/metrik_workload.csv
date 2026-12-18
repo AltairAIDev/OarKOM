@@ -1,0 +1,10 @@
+workload,desain,benar,waktu stabil rata-rata,waktu stabil maks,transisi gerbang per operasi
+W1,Baseline,256/256,6.56,10,52.9
+W1,Usulan V1,256/256,8.05,15,65.0
+W1,Usulan V2,256/256,7.39,12,48.0
+W2,Baseline,256/256,6.13,10,58.1
+W2,Usulan V1,256/256,6.50,15,59.4
+W2,Usulan V2,256/256,6.34,12,51.9
+W3,Baseline,256/256,5.08,10,56.3
+W3,Usulan V1,256/256,6.13,15,69.0
+W3,Usulan V2,256/256,5.84,12,59.3
